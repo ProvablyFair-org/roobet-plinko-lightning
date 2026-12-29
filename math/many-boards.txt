@@ -1,0 +1,4 @@
+Boards: 20000
+RTP percent, lowest 95.9715, average 95.9772, highest 95.9830
+Zero-payout paths out of 65,536: 28886
+Chance of getting at least the stake back, percent: 3.5 to 26.2

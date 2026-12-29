@@ -1,0 +1,18 @@
+{
+  "faq": {
+    "length": 442,
+    "sha256": "1195446bf6f64ef9cd859aa2e237285b2dc1d1da7463f80345bf4f202541a013"
+  },
+  "free": {
+    "length": 226,
+    "sha256": "ddc910086715d6956c59fcb5831717117746c47b95226e5a18ab798b2528ba2a"
+  },
+  "lightning": {
+    "length": 363,
+    "sha256": "b9d2b522ae94fbbed3ca375cdde5f582c77df5722c121be25ac89fb5285e805d"
+  },
+  "play": {
+    "length": 304,
+    "sha256": "381d98c3fa8d4cf23ae8a3285883523fe17e93809a285730931ebf1830d87930"
+  }
+}

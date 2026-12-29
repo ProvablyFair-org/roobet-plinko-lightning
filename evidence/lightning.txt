@@ -1,0 +1,1 @@
+Lightning: In the lightning mode, the number of lines is strictly set at 16 lines, with the highest multiplier you can potentially land on being 1,000x. In this mode, there are 3 dead zones symbolized by a skull, where if you land on them, you lose your wager. Besides that, there are scattered low multipliers in the center area, like 0.07x, 0.57x, 1x, and 1.1x.

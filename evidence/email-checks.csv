@@ -1,0 +1,5 @@
+signed_date_utc,signing_domain,body_hash_matches,signed_headers_verified,time_window_at_review,signed_message_date_header_time_utc
+2026-11-09,roobet.intercom-mail.com,yes,yes,expired,14:21:53
+2026-11-09,mailgun.org,yes,yes,expired,14:21:53
+2026-11-13,roobet.intercom-mail.com,yes,yes,expired,14:49:14
+2026-11-13,mailgun.org,yes,yes,expired,14:49:14
